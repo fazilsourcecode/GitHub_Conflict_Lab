@@ -1,4 +1,4 @@
 def register():
-    print("User Registration Module")
+    print("Updated User Registration Module")
 
 register()
