@@ -1,4 +1,4 @@
-Student A: Repository Owner
+Student A: Team Leader
 
 Student B: Developer 1
 
