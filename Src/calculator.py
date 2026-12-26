@@ -1,4 +1,4 @@
-def calculate():
-    print("SI and CI Calculation")
+def add(a, b):
+    return a + b
 
-calculate()
+print(add(10, 20))
