@@ -1,4 +1,4 @@
-Student A: Project Manager
+Student A: Project Manager and Team Leader
 
 Student B: Developer 1
 
