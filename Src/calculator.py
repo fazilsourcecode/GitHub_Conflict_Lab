@@ -1,4 +1,4 @@
 def calculate():
-    print("SI")
+    print("SI and CI Calculation")
 
 calculate()
