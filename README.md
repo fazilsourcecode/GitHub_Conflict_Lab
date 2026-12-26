@@ -1,6 +1,16 @@
-Student A: Project Manager and Team Leader
+\## Student Details Module
 
-Student B: Developer 1
 
-Student C: Developer 2
+
+This module demonstrates GitHub collaboration.
+
+
+
+Features:
+
+\- Student registration
+
+\- Student details management
+
+\- GitHub Pull Request workflow
 
